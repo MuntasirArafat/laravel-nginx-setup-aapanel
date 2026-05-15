@@ -10,7 +10,9 @@ This repository contains a simple production-ready Nginx configuration guide for
 
 Make sure your Nginx root points to Laravel's `public` folder:
 
+```
 /www/wwwroot/example.com/public
+```
 
 ### 2. Laravel Routing Configuration
 
