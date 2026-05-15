@@ -1,10 +1,10 @@
-# 🌐 Laravel Nginx Production Setup
+# Laravel Nginx Production Setup
 
 This repository contains a simple production-ready Nginx configuration guide for running a Laravel application.
 
 ---
 
-## 🚀 Production Nginx Setup (IMPORTANT)
+## Production Nginx Setup (IMPORTANT)
 
 ### 1. Set Nginx Root
 
@@ -24,7 +24,7 @@ location / {
 }
 ```
 
-🧑‍💻 Example Nginx Block
+### Example Nginx Block
 
 ```
 server {
